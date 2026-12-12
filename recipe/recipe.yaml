@@ -1,5 +1,5 @@
 context:
-  version: "7.0.0"
+  version: "7.1.0"
 
 package:
   name: jasmine-npm
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://registry.npmjs.org/jasmine/-/jasmine-${{ version }}.tgz
-  sha256: 9cc640c50002c5a3f944c76f482411a6a081fd23bb7213a6f619862c831efafb
+  sha256: 79206b7457f5194d18056303ca8b30d63b5e147a3c6395f3e446aa1ef8a79e6e
 
 build:
   number: 0
